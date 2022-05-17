@@ -24,10 +24,16 @@ Here I will list general setup guidelines, and create pages for each of my imple
 - Feline Agility
 - Relentless Endurance
 - Brave
-- Psionic Power: Psionic Wispers 
+- Psionic Power: Psionic Whispers 
 - Psionic Power: Psi-Bolstered Knack
 - Dimension Door (cape of mountebank)
 - Channel Divinity: Path to the Grave
+- Absorb Elements
+- Hex Macro
+- Spirit Guardians
+- Hurl Thunderbolt
+- Holy Weapon
+- Seering Song
                                                                                                       
 <p>&nbsp;</p>
 </details>
